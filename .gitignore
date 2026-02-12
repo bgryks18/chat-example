@@ -35,5 +35,3 @@ coverage/
 # Optional
 *.local
 
-# Markdown (not tracked)
-*.md
